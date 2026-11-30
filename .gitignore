@@ -1,0 +1,24 @@
+# Python and test leftovers
+__pycache__/
+*.pyc
+.venv/
+_selftest_*/
+*.stackdump
+
+# Built packages (attach these to a release instead)
+*.zip
+*.skill
+
+# Assets made while using the skill in this folder
+/assets/
+/style/
+*.blend1
+
+# Private and system files
+.env
+.env.*
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+# The same line endings on every system
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+
+# Needed only in the repository, so left out of the package made by "git archive"
+.gitattributes   export-ignore
+.gitignore       export-ignore
+.github          export-ignore
+CONTRIBUTING.md  export-ignore
+README.md        export-ignore
